@@ -1,0 +1,38 @@
+# --- Secrets / local state ---
+.env
+bot.db
+bot.db-journal
+bot.db-shm
+bot.db-wal
+bot.log
+bot.log.*
+
+# --- WhatsApp session (contains auth tokens) ---
+whatsapp_bridge/.wwebjs_auth/
+whatsapp_bridge/.wwebjs_cache/
+
+# --- Node ---
+whatsapp_bridge/node_modules/
+whatsapp_bridge/npm-debug.log*
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Playwright ---
+test-results/
+playwright-report/
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

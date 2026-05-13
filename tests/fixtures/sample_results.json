@@ -1,0 +1,23 @@
+{
+  "_comment": "Canned ProductData JSONs used by the tests. Tests currently construct ProductData inline for clarity; this file is a placeholder for additional fixtures.",
+  "milk_500ml_zepto": {
+    "title": "Amul Taaza Toned Milk 500ml",
+    "price_paise": 2700,
+    "mrp_paise": 2900,
+    "rating": 4.5,
+    "in_stock": true,
+    "url": "https://www.zeptonow.com/p/amul-taaza-toned-milk-500ml/abc",
+    "platform_name": "Zepto",
+    "raw_brand": "Amul Taaza"
+  },
+  "milk_500ml_blinkit": {
+    "title": "Amul Taaza Toned Milk 500ml",
+    "price_paise": 2800,
+    "mrp_paise": 2900,
+    "rating": 4.4,
+    "in_stock": true,
+    "url": "https://blinkit.com/prn/amul-taaza-toned-milk-500ml/prid/xyz",
+    "platform_name": "Blinkit",
+    "raw_brand": "Amul Taaza"
+  }
+}
